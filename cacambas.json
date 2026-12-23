@@ -1,14 +1,6 @@
 {
- "atualizado": "2026-12-23T18:16:01.927Z",
- "cacambas": [
-  {
-   "code": "TL-02",
-   "type": "Alta",
-   "tara": 3400,
-   "status": "Operacional",
-   "location": "PARÁ DE MINAS"
-  }
- ],
+ "atualizado": "2026-12-23T18:25:23.719Z",
+ "cacambas": [],
  "historico": [
   {
    "id": "dmp-1797679526293",
