@@ -1,6 +1,14 @@
 {
- "atualizado": "2026-12-23T18:11:40.543Z",
- "cacambas": [],
+ "atualizado": "2026-12-23T18:16:01.927Z",
+ "cacambas": [
+  {
+   "code": "TL-02",
+   "type": "Alta",
+   "tara": 3400,
+   "status": "Operacional",
+   "location": "PARÁ DE MINAS"
+  }
+ ],
  "historico": [
   {
    "id": "dmp-1797679526293",
@@ -32,14 +40,14 @@
    "id": "dmp-1797681864567",
    "code": "TL-02",
    "type": "Alta",
-   "requester": "Observações",
-   "executor": "Observações",
+   "requester": "Washington",
+   "executor": "Antonio",
    "startDate": "2026-12-19",
    "endDate": "2026-12-19",
    "daysSpent": 1,
    "taraBefore": 2380,
    "taraAfter": 3400,
-   "desc": "ObservaçõesObservações"
+   "desc": "Troca de correntes \nTroca de escadas\nEnchimento do gancho de içamento"
   },
   {
    "id": "dmp-1797948896647",
