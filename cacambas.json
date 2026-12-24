@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T12:52:09.444Z",
+ "atualizado": "2026-12-24T12:58:08.274Z",
  "cacambas": [
   {
    "code": "TL-02",
@@ -9,23 +9,9 @@
    "location": "PARÁ DE MINAS"
   },
   {
-   "code": "TL-03",
-   "type": "Alta",
-   "tara": 0,
-   "status": "Operacional",
-   "location": "-"
-  },
-  {
    "code": "TL-04",
    "type": "Alta",
-   "tara": 2670,
-   "status": "Operacional",
-   "location": "MATRIZ"
-  },
-  {
-   "code": "TL-05",
-   "type": "Alta",
-   "tara": 0,
+   "tara": 3370,
    "status": "Operacional",
    "location": "-"
   },
@@ -39,77 +25,63 @@
   {
    "code": "TL-07",
    "type": "Alta",
-   "tara": 2690,
+   "tara": 2670,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-08",
    "type": "Alta",
    "tara": 2680,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-09",
    "type": "Alta",
    "tara": 2680,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-10",
    "type": "Alta",
    "tara": 2740,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-11",
    "type": "Alta",
    "tara": 2490,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-12",
    "type": "Alta",
    "tara": 2960,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-16",
    "type": "Alta",
-   "tara": 2620,
-   "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
-  },
-  {
-   "code": "TL-18",
-   "type": "Alta",
-   "tara": 0,
+   "tara": 2600,
    "status": "Operacional",
    "location": "-"
   },
   {
    "code": "TL-19",
    "type": "Alta",
-   "tara": 2730,
+   "tara": 2720,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-20",
    "type": "Alta",
-   "tara": 2510,
-   "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
-  },
-  {
-   "code": "TL-24",
-   "type": "Alta",
-   "tara": 0,
+   "tara": 2520,
    "status": "Operacional",
    "location": "-"
   },
@@ -118,77 +90,77 @@
    "type": "Alta",
    "tara": 2660,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-27",
    "type": "Alta",
    "tara": 2700,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-29",
    "type": "Alta",
-   "tara": 2560,
+   "tara": 2580,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-31",
    "type": "Alta",
    "tara": 2210,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-33",
    "type": "Alta",
    "tara": 2700,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-37",
    "type": "Alta",
    "tara": 2250,
    "status": "Operacional",
-   "location": "PERDIZES FUNDIÇÃO"
+   "location": "-"
   },
   {
    "code": "TL-38",
    "type": "Alta",
-   "tara": 2630,
+   "tara": 2660,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-40",
    "type": "Alta",
    "tara": 2750,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-41",
    "type": "Alta",
    "tara": 2790,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-42",
    "type": "Alta",
    "tara": 2830,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-43",
    "type": "Alta",
-   "tara": 2830,
+   "tara": 3450,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-44",
@@ -207,42 +179,42 @@
   {
    "code": "TL-46",
    "type": "Alta",
-   "tara": 2580,
+   "tara": 2600,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-47",
    "type": "Alta",
    "tara": 2800,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-48",
    "type": "Alta",
    "tara": 2800,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-49",
    "type": "Alta",
-   "tara": 2770,
+   "tara": 2800,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-50",
    "type": "Alta",
-   "tara": 2810,
+   "tara": 2780,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-51",
    "type": "Alta",
-   "tara": 2800,
+   "tara": 2790,
    "status": "Operacional",
    "location": "-"
   },
@@ -251,75 +223,75 @@
    "type": "Alta",
    "tara": 2540,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-53",
    "type": "Alta",
-   "tara": 2670,
+   "tara": 2680,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-54",
    "type": "Alta",
-   "tara": 2670,
+   "tara": 2680,
    "status": "Operacional",
-   "location": "PARA DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-55",
    "type": "Alta",
    "tara": 2680,
    "status": "Operacional",
-   "location": "PARA DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-56",
    "type": "Alta",
-   "tara": 2670,
+   "tara": 2660,
    "status": "Operacional",
-   "location": "Pará de Minas"
+   "location": "-"
   },
   {
    "code": "TL-57",
    "type": "Alta",
-   "tara": 2680,
+   "tara": 2700,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-58",
    "type": "Alta",
    "tara": 2720,
    "status": "Operacional",
-   "location": "Matriz"
+   "location": "-"
   },
   {
    "code": "TL-59",
    "type": "Alta",
-   "tara": 2660,
+   "tara": 2650,
    "status": "Operacional",
-   "location": "MATRIZ"
+   "location": "-"
   },
   {
    "code": "TL-60",
    "type": "Alta",
    "tara": 2680,
    "status": "Operacional",
-   "location": "PERDIZES FUNDIÇÃO"
+   "location": "-"
   },
   {
    "code": "TL-61",
    "type": "Alta",
-   "tara": 2700,
+   "tara": 2670,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-62",
    "type": "Alta",
-   "tara": 2660,
+   "tara": 2670,
    "status": "Operacional",
    "location": "-"
   },
@@ -328,21 +300,21 @@
    "type": "Alta",
    "tara": 2670,
    "status": "Operacional",
-   "location": "PERDIZES SUCATEIRA"
+   "location": "-"
   },
   {
    "code": "TL-64",
    "type": "Alta",
    "tara": 2680,
    "status": "Operacional",
-   "location": "PARÁ DE MINAS"
+   "location": "-"
   },
   {
    "code": "TL-65",
    "type": "Alta",
-   "tara": 2510,
+   "tara": 2540,
    "status": "Operacional",
-   "location": "Matriz"
+   "location": "-"
   },
   {
    "code": "TL-66",
@@ -352,58 +324,30 @@
    "location": "-"
   },
   {
-   "code": "TL-67",
-   "type": "Alta",
-   "tara": 0,
-   "status": "Operacional",
-   "location": "-"
-  },
-  {
    "code": "TL-68",
    "type": "Alta",
    "tara": 2710,
-   "status": "Operacional",
-   "location": "Matriz"
-  },
-  {
-   "code": "TL-69",
-   "type": "Alta",
-   "tara": 0,
-   "status": "Operacional",
-   "location": "-"
-  },
-  {
-   "code": "TL-70",
-   "type": "Alta",
-   "tara": 0,
    "status": "Operacional",
    "location": "-"
   },
   {
    "code": "TL-71",
    "type": "Alta",
-   "tara": 3730,
+   "tara": 3720,
    "status": "Operacional",
-   "location": "PM"
+   "location": "-"
   },
   {
    "code": "TL-72",
    "type": "Alta",
-   "tara": 2720,
+   "tara": 2710,
    "status": "Operacional",
-   "location": "PM"
+   "location": "-"
   },
   {
    "code": "TL-78",
    "type": "Alta",
    "tara": 2830,
-   "status": "Operacional",
-   "location": "PM"
-  },
-  {
-   "code": "TL-89",
-   "type": "Alta",
-   "tara": 0,
    "status": "Operacional",
    "location": "-"
   }
@@ -473,6 +417,19 @@
    "taraBefore": 2380,
    "taraAfter": 2380,
    "desc": "Troca do assoalho\nTroca do braço de acionamento das portas"
+  },
+  {
+   "id": "dmp-1798117086055",
+   "code": "TL-02",
+   "type": "Alta",
+   "requester": "Washington",
+   "executor": "Antonio",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-24",
+   "daysSpent": 1,
+   "taraBefore": 2380,
+   "taraAfter": 2380,
+   "desc": "TESTE"
   },
   {
    "id": "dmp-xl-0001",
